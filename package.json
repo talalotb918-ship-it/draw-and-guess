@@ -1,0 +1,9 @@
+{
+  "name": "draw-and-guess",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npm install --prefix client && npm run build --prefix client && npm install --prefix server",
+    "start": "node server/index.js"
+  }
+}
