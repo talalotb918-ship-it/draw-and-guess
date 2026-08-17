@@ -1,0 +1,11 @@
+{
+  "Animals": ["cat", "dog", "lion", "elephant", "giraffe", "horse", "camel", "rabbit", "fox", "bear", "tiger", "monkey", "sheep", "cow", "chicken", "duck", "donkey", "mouse", "snake", "turtle", "fish", "shark", "dolphin", "bee", "butterfly", "spider", "ant", "owl", "eagle", "parrot", "penguin", "kangaroo", "crocodile", "crow", "pigeon"],
+  "Food & Drinks": ["apple", "banana", "orange", "grapes", "watermelon", "strawberry", "bread", "cheese", "egg", "pizza", "burger", "roast chicken", "rice", "fried fish", "tea", "coffee", "juice", "milk", "honey", "cake", "ice cream", "chocolate", "french fries", "shawarma", "dates", "olive", "lemon", "carrot", "tomato", "onion"],
+  "Jobs": ["doctor", "teacher", "engineer", "chef", "police officer", "firefighter", "pilot", "carpenter", "tailor", "farmer", "fisherman", "painter", "musician", "nurse", "barber", "driver", "sailor", "soldier", "lawyer", "journalist"],
+  "Tools & Home": ["scissors", "hammer", "screwdriver", "key", "clock", "lamp", "chair", "table", "bed", "door", "window", "mirror", "toothbrush", "umbrella", "glasses", "phone", "television", "fridge", "oven", "washing machine", "fan", "candle", "book", "pen", "bag"],
+  "Sports & Fun": ["football", "basketball", "swimming", "running", "bicycle", "skating", "boxing", "chess", "kite", "guitar", "drum", "piano", "dancing", "circus", "fireworks"],
+  "Nature & Places": ["sun", "moon", "star", "cloud", "rain", "snow", "rainbow", "mountain", "sea", "river", "desert", "forest", "volcano", "waterfall", "island", "mosque", "school", "hospital", "airport", "stadium", "garden", "market", "tower"],
+  "Transport": ["car", "truck", "motorcycle", "train", "airplane", "ship", "boat", "bus", "rocket", "hot air balloon"],
+  "Clothes & Objects": ["shirt", "pants", "shoe", "hat", "coat", "ring", "watch", "backpack", "umbrella", "flag", "castle", "crown", "sword", "shield", "key"],
+  "Actions & Feelings": ["sleep", "laugh", "cry", "dance", "sing", "jump", "swim", "cook", "read", "write", "run", "climb", "fly", "anger", "fear", "joy"]
+}
